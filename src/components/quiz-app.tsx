@@ -393,13 +393,8 @@ function Home({
         <ThemeToggle />
       </div>
       <h1 className="mt-3 max-w-xl font-serif text-4xl leading-tight font-medium text-ink sm:text-5xl">
-        Class questions, shuffled. Same wording as the packet.
+        Final Exam Preparation
       </h1>
-      <p className="mt-4 max-w-xl text-base leading-normal text-muted">
-        {QUESTIONS.length} questions from August 25 through November 19. Choices stay in
-        A–E order so the letters match the answer key. Two items are repeated in the
-        original packet, so they appear twice here too.
-      </p>
 
       <div className="mt-8 grid gap-3 sm:grid-cols-3">
         <Stat label="In the set" value={String(QUESTIONS.length)} />

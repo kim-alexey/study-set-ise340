@@ -30,6 +30,30 @@ const q = (
 /** Verbatim class questions from the ISE 340 packet. Do not reword. */
 export const QUESTIONS: Question[] = [
   q(
+    "2026-11-24-0938",
+    "November 24, 2026, 9:38AM",
+    "The US government does NOT have offices providing support for the protection of this type of intellectual property.",
+    "B",
+    [
+      ["A", "Trademark"],
+      ["B", "Trade secret"],
+      ["C", "Copyright"],
+      ["D", "Patent"],
+    ],
+  ),
+  q(
+    "2026-11-24-0936",
+    "November 24, 2026, 9:36AM",
+    "What sort of intellectual property protection lasts for the lifetime of the creator?",
+    "C",
+    [
+      ["A", "Trademark"],
+      ["B", "Trade secret"],
+      ["C", "Copyright"],
+      ["D", "Patent"],
+    ],
+  ),
+  q(
     "2026-11-19-0946",
     "November 19, 2026, 9:46AM",
     "Which of the following is an appropriate historical or cultural location for Project #3?",
